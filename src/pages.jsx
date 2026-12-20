@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from './router.jsx'
-import { ROUTE, LANES, MAKERS, CUSTOMERS, BUYING, COMPANY, CERTS, FAQ, NAICS } from './content.js'
+import { ROUTE, LANES, MAKERS, AGENCY_MARKS, CUSTOMERS, BUYING, COMPANY, CERTS, FAQ, NAICS } from './content.js'
 
 function PageHead({ title, lede, home, children }) {
   return (
@@ -70,6 +70,14 @@ function MakerWall() {
 
 function CustomerList() {
   return (
+    <>
+    <ul className="agency-marks">
+      {AGENCY_MARKS.map((m) => (
+        <li key={m.name}>
+          <img src={m.src} alt={m.name} className={m.wide ? 'is-wide' : undefined} loading="lazy" />
+        </li>
+      ))}
+    </ul>
     <div className="customers">
       {CUSTOMERS.map(([level, names]) => (
         <div key={level} className="customers-group">
@@ -82,6 +90,10 @@ function CustomerList() {
         </div>
       ))}
     </div>
+    <p className="marks-note">
+      Agency seals and marks identify our customers. They do not imply endorsement by any agency.
+    </p>
+    </>
   )
 }
 

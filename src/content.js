@@ -73,6 +73,15 @@ export const MAKERS = [
   { name: 'FC Safety (French Creek)', src: '/logos/frenchcreek.png', wide: true, blurb: 'Harnesses, lanyards, lifelines, anchors' },
 ]
 
+// Official marks of awarding agencies, shown unaltered above the customer list.
+export const AGENCY_MARKS = [
+  { name: 'Department of Veterans Affairs', src: '/logos/agencies/va.png' },
+  { name: 'Federal Bureau of Investigation', src: '/logos/agencies/fbi.png' },
+  { name: 'United States Navy', src: '/logos/agencies/navy.png' },
+  { name: 'United States Coast Guard', src: '/logos/agencies/uscg.png' },
+  { name: 'Illinois Department of Corrections', src: '/logos/agencies/idoc.png', wide: true },
+]
+
 export const CUSTOMERS = [
   ['Federal', ['Department of Veterans Affairs', 'Federal Bureau of Investigation', 'U.S. Navy, Naval Sea Systems Command', 'U.S. Coast Guard']],
   ['State', ['Illinois Department of Corrections']],

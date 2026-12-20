@@ -414,6 +414,26 @@ textarea:focus-visible {
 
 /* ---------- Customers ---------- */
 
+.agency-marks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 28px 48px;
+  margin-bottom: 44px;
+}
+.agency-marks img {
+  display: block;
+  height: 92px;
+  width: auto;
+}
+.agency-marks img.is-wide {
+  height: 52px;
+}
+.marks-note {
+  margin-top: 28px;
+  font-size: 0.875rem;
+  color: var(--color-gray);
+}
 .customers {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -747,6 +767,15 @@ textarea:focus-visible {
   }
 }
 @media (max-width: 560px) {
+  .agency-marks {
+    gap: 20px 28px;
+  }
+  .agency-marks img {
+    height: 68px;
+  }
+  .agency-marks img.is-wide {
+    height: 40px;
+  }
   body {
     font-size: 17px;
   }
